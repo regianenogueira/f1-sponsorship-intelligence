@@ -37,7 +37,44 @@ _(a preencher no Dia 4 — diagrama; versão detalhada em `arquitetura.html`)_
 _(a preencher no Dia 3 — camadas Bronze/Silver/Gold, DAG e score)_
 
 ## 4. Fontes de dados validadas
-_(a preencher no Dia 2 — matriz de fontes + saída de `validate_sources_output.txt`, já gerada no Dia 1)_
+
+Cada fonte foi testada ao vivo com `scripts/validate_sources.py` (contrato do JSON, não só o HTTP 200). O pipeline só **depende** das APIs e dos CSVs; os portais das equipes são apenas informativos.
+
+| Fonte | Formato | Alimenta | Risco → mitigação |
+|---|---|---|---|
+| **Jolpica F1 API** (`api.jolpi.ca/ergast/f1`) — sucessora da Ergast | JSON `MRData`, paginado (`limit=100`) | `silver.dim_teams`, `dim_circuits`, `dim_races`, `fact_race_results` | Rate limit → `sleep` entre chamadas, User-Agent explícito, retries do Airflow e modo snapshot |
+| **World Bank API v2** (`NY.GDP.MKTP.CD`, `SP.POP.TOTL`) | JSON lista `[metadata, registros]` | `silver.dim_markets` | Valor nulo no ano mais recente → `mrv=5` e uso do último valor não nulo |
+| **CSV curado de patrocinadores** (`data/curated/team_sponsors.csv`) | CSV, 155 linhas, 11 equipes | `bronze.raw_sponsors` → `silver.dim_sponsors`, `bridge_team_sponsors` | Sites das equipes têm proteção anti-bot → CSV versionado com `source_url`, `collected_at` e `evidence_level` |
+| **CSVs de referência** (`data/reference/`) | CSV | `silver.ref_country_iso3`, `ref_regional_audience` | Audiência regional sem fonte pública → premissa neutra declarada, ajustável no dashboard |
+| Portais das equipes | HTML | — (só informativo) | Bloqueio anti-bot (ex.: Ferrari devolve 403) → não entram na DAG |
+
+**Proveniência dos patrocinadores (`evidence_level`):** `page_extract` = marcas lidas do HTML da página oficial da equipe em 16/12/2026 (Mercedes, Red Bull, Aston Martin, Haas, RB e Williams); `knowledge_unverified` = marcas de conhecimento público cuja página não pôde ser lida (McLaren, Ferrari, Alpine, Audi e Cadillac). A cobertura é declarada, não escondida.
+
+**Modo offline:** `data/snapshots/` guarda os 28 JSONs das APIs (calendário, construtores, classificação, 23 rodadas e 2 indicadores do World Bank). Com `F1_USE_SNAPSHOT=1` no `.env`, a DAG roda sem internet. O snapshot é uma chave **manual**, não um fallback automático, para que o retry do Airflow seja exercitado de verdade.
+
+Saída real do pré-flight (16/12/2026):
+
+```text
+=== 1. VALIDAÇÃO DE CONTRATO DAS APIS REST (JSON) ===
+[OK] Jolpica - Calendário 2026 | HTTP 200 | Schema válido: True
+[OK] Jolpica - Construtores 2026 | HTTP 200 | Schema válido: True
+[OK] Jolpica - Classificação 2026 | HTTP 200 | Schema válido: True
+[OK] Jolpica - Resultados rodada 1 (2026) | HTTP 200 | Schema válido: True
+[OK] World Bank - PIB (NY.GDP.MKTP.CD) | HTTP 200 | Schema válido: True
+[OK] World Bank - População (SP.POP.TOTL) | HTTP 200 | Schema válido: True
+
+=== 2. ACESSIBILIDADE DOS PORTAIS DE PATROCINADORES (informativo) ===
+[OK] Mercedes | HTTP 200 | URL final: https://www.mercedesamgf1.com/partners
+[OK] Red Bull | HTTP 200 | URL final: https://www.redbullracing.com/int-en/partners
+[OK] McLaren | HTTP 200 | URL final: https://www.mclaren.com/racing/
+[NOTA] Ferrari (https://www.ferrari.com/en-EN/formula1/partners) bloqueio anti-bot/redirect (HTTP Error 403: Forbidden) -> usar CSV curado.
+[OK] Aston Martin | HTTP 200 | URL final: https://www.astonmartinf1.com/en-GB/partners
+[OK] Williams | HTTP 200 | URL final: https://www.williamsf1.com/partners
+[OK] Haas | HTTP 200 | URL final: https://www.haasf1team.com/partners
+[OK] RB (Visa Cash App) | HTTP 200 | URL final: https://www.visacashapprb.com/int-en/partners
+
+Resumo: 0 falha(s) em APIs (portais de equipes são apenas informativos).
+```
 
 ## 5. Ferramentas e justificativas
 
