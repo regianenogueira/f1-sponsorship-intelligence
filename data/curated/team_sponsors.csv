@@ -1,0 +1,156 @@
+season,constructor_id,sponsor_name,sector,tier,source_url,collected_at,evidence_level
+2026,mercedes,Petronas,Energy & Lubricants,Title Partner,https://www.mercedesamgf1.com/partners,2026-12-16,page_extract
+2026,mercedes,HPE,Hardware & Enterprise Tech,Official Partner,https://www.mercedesamgf1.com/partners,2026-12-16,page_extract
+2026,mercedes,AMD,Hardware & Enterprise Tech,Official Partner,https://www.mercedesamgf1.com/partners,2026-12-16,page_extract
+2026,mercedes,CrowdStrike,Cybersecurity & Cloud,Official Partner,https://www.mercedesamgf1.com/partners,2026-12-16,page_extract
+2026,mercedes,Microsoft,Cloud & Enterprise Tech,Official Partner,https://www.mercedesamgf1.com/partners,2026-12-16,page_extract
+2026,mercedes,SAP,Cloud & Enterprise Tech,Official Partner,https://www.mercedesamgf1.com/partners,2026-12-16,page_extract
+2026,mercedes,Nubank,Financial Services & Fintech,Official Partner,https://www.mercedesamgf1.com/partners,2026-12-16,page_extract
+2026,mercedes,UBS,Financial Services & Fintech,Official Partner,https://www.mercedesamgf1.com/partners,2026-12-16,page_extract
+2026,mercedes,Nasdaq,Financial Services & Fintech,Official Partner,https://www.mercedesamgf1.com/partners,2026-12-16,page_extract
+2026,mercedes,PepsiCo,Consumer & Beverage,Official Partner,https://www.mercedesamgf1.com/partners,2026-12-16,page_extract
+2026,mercedes,Marriott Bonvoy,"Travel, Hospitality & Logistics",Official Partner,https://www.mercedesamgf1.com/partners,2026-12-16,page_extract
+2026,mercedes,INEOS,Industrial & Engineering,Official Partner,https://www.mercedesamgf1.com/partners,2026-12-16,page_extract
+2026,mercedes,Qualcomm Snapdragon,Hardware & Enterprise Tech,Official Partner,https://www.mercedesamgf1.com/partners,2026-12-16,page_extract
+2026,mercedes,TeamViewer,Cloud & Enterprise Tech,Official Partner,https://www.mercedesamgf1.com/partners,2026-12-16,page_extract
+2026,mercedes,Solera,Cloud & Enterprise Tech,Official Partner,https://www.mercedesamgf1.com/partners,2026-12-16,page_extract
+2026,mercedes,Vercel,Cloud & Enterprise Tech,Official Partner,https://www.mercedesamgf1.com/partners,2026-12-16,page_extract
+2026,mercedes,Meta AI,Cloud & Enterprise Tech,Official Partner,https://www.mercedesamgf1.com/partners,2026-12-16,page_extract
+2026,mercedes,adidas,Luxury & Apparel,Official Partner,https://www.mercedesamgf1.com/partners,2026-12-16,page_extract
+2026,mercedes,IWC,Luxury & Apparel,Official Partner,https://www.mercedesamgf1.com/partners,2026-12-16,page_extract
+2026,mercedes,Pirelli,Automotive,Supplier,https://www.mercedesamgf1.com/partners,2026-12-16,page_extract
+2026,red_bull,Oracle,Cloud & Enterprise Tech,Title Partner,https://www.redbullracing.com/int-en/partners,2026-12-16,page_extract
+2026,red_bull,Visa,Financial Services & Fintech,Official Partner,https://www.redbullracing.com/int-en/partners,2026-12-16,page_extract
+2026,red_bull,AT&T,Telecom & Media,Official Partner,https://www.redbullracing.com/int-en/partners,2026-12-16,page_extract
+2026,red_bull,Mobil 1,Energy & Lubricants,Official Partner,https://www.redbullracing.com/int-en/partners,2026-12-16,page_extract
+2026,red_bull,Ford Racing,Automotive,Supplier,https://www.redbullracing.com/int-en/partners,2026-12-16,page_extract
+2026,red_bull,Pirelli,Automotive,Supplier,https://www.redbullracing.com/int-en/partners,2026-12-16,page_extract
+2026,red_bull,Siemens,Industrial & Engineering,Official Partner,https://www.redbullracing.com/int-en/partners,2026-12-16,page_extract
+2026,red_bull,Hexagon,Industrial & Engineering,Official Partner,https://www.redbullracing.com/int-en/partners,2026-12-16,page_extract
+2026,red_bull,DMG MORI,Industrial & Engineering,Official Partner,https://www.redbullracing.com/int-en/partners,2026-12-16,page_extract
+2026,red_bull,1Password,Cybersecurity & Cloud,Official Partner,https://www.redbullracing.com/int-en/partners,2026-12-16,page_extract
+2026,red_bull,Rokt,Cloud & Enterprise Tech,Official Partner,https://www.redbullracing.com/int-en/partners,2026-12-16,page_extract
+2026,red_bull,Indeed,Cloud & Enterprise Tech,Official Partner,https://www.redbullracing.com/int-en/partners,2026-12-16,page_extract
+2026,red_bull,Synopsys,Hardware & Enterprise Tech,Official Partner,https://www.redbullracing.com/int-en/partners,2026-12-16,page_extract
+2026,red_bull,Carlyle,Financial Services & Fintech,Official Partner,https://www.redbullracing.com/int-en/partners,2026-12-16,page_extract
+2026,red_bull,AvaTrade,Financial Services & Fintech,Official Partner,https://www.redbullracing.com/int-en/partners,2026-12-16,page_extract
+2026,red_bull,Hard Rock,"Travel, Hospitality & Logistics",Official Partner,https://www.redbullracing.com/int-en/partners,2026-12-16,page_extract
+2026,red_bull,Heineken,Consumer & Beverage,Official Partner,https://www.redbullracing.com/int-en/partners,2026-12-16,page_extract
+2026,red_bull,YETI,Consumer & Beverage,Official Partner,https://www.redbullracing.com/int-en/partners,2026-12-16,page_extract
+2026,red_bull,TAG Heuer,Luxury & Apparel,Official Partner,https://www.redbullracing.com/int-en/partners,2026-12-16,page_extract
+2026,red_bull,New Era,Luxury & Apparel,Official Partner,https://www.redbullracing.com/int-en/partners,2026-12-16,page_extract
+2026,red_bull,Castore,Luxury & Apparel,Official Partner,https://www.redbullracing.com/int-en/partners,2026-12-16,page_extract
+2026,aston_martin,Aramco,Energy & Lubricants,Title Partner,https://www.astonmartinf1.com/en-GB/partners,2026-12-16,page_extract
+2026,aston_martin,Valvoline,Energy & Lubricants,Official Partner,https://www.astonmartinf1.com/en-GB/partners,2026-12-16,page_extract
+2026,aston_martin,Honda,Automotive,Supplier,https://www.astonmartinf1.com/en-GB/partners,2026-12-16,page_extract
+2026,aston_martin,Pirelli,Automotive,Supplier,https://www.astonmartinf1.com/en-GB/partners,2026-12-16,page_extract
+2026,aston_martin,Cognizant,Cloud & Enterprise Tech,Official Partner,https://www.astonmartinf1.com/en-GB/partners,2026-12-16,page_extract
+2026,aston_martin,ServiceNow,Cloud & Enterprise Tech,Official Partner,https://www.astonmartinf1.com/en-GB/partners,2026-12-16,page_extract
+2026,aston_martin,Cohere,Cloud & Enterprise Tech,Official Partner,https://www.astonmartinf1.com/en-GB/partners,2026-12-16,page_extract
+2026,aston_martin,CoreWeave,Cloud & Enterprise Tech,Official Partner,https://www.astonmartinf1.com/en-GB/partners,2026-12-16,page_extract
+2026,aston_martin,UKG,Cloud & Enterprise Tech,Official Partner,https://www.astonmartinf1.com/en-GB/partners,2026-12-16,page_extract
+2026,aston_martin,Zscaler,Cybersecurity & Cloud,Official Partner,https://www.astonmartinf1.com/en-GB/partners,2026-12-16,page_extract
+2026,aston_martin,NetApp,Hardware & Enterprise Tech,Official Partner,https://www.astonmartinf1.com/en-GB/partners,2026-12-16,page_extract
+2026,aston_martin,Arm,Hardware & Enterprise Tech,Official Partner,https://www.astonmartinf1.com/en-GB/partners,2026-12-16,page_extract
+2026,aston_martin,Xerox,Hardware & Enterprise Tech,Official Partner,https://www.astonmartinf1.com/en-GB/partners,2026-12-16,page_extract
+2026,aston_martin,Coinbase,Betting & Crypto,Official Partner,https://www.astonmartinf1.com/en-GB/partners,2026-12-16,page_extract
+2026,aston_martin,Pepperstone,Financial Services & Fintech,Official Partner,https://www.astonmartinf1.com/en-GB/partners,2026-12-16,page_extract
+2026,aston_martin,Public,Financial Services & Fintech,Official Partner,https://www.astonmartinf1.com/en-GB/partners,2026-12-16,page_extract
+2026,aston_martin,Breitling,Luxury & Apparel,Official Partner,https://www.astonmartinf1.com/en-GB/partners,2026-12-16,page_extract
+2026,aston_martin,BOSS,Luxury & Apparel,Official Partner,https://www.astonmartinf1.com/en-GB/partners,2026-12-16,page_extract
+2026,aston_martin,PUMA,Luxury & Apparel,Official Partner,https://www.astonmartinf1.com/en-GB/partners,2026-12-16,page_extract
+2026,aston_martin,Glenfiddich,Consumer & Beverage,Official Partner,https://www.astonmartinf1.com/en-GB/partners,2026-12-16,page_extract
+2026,aston_martin,Regent Seven Seas Cruises,"Travel, Hospitality & Logistics",Official Partner,https://www.astonmartinf1.com/en-GB/partners,2026-12-16,page_extract
+2026,aston_martin,Atlas Air,"Travel, Hospitality & Logistics",Official Partner,https://www.astonmartinf1.com/en-GB/partners,2026-12-16,page_extract
+2026,aston_martin,JCB,Industrial & Engineering,Official Partner,https://www.astonmartinf1.com/en-GB/partners,2026-12-16,page_extract
+2026,aston_martin,TikTok,Telecom & Media,Official Partner,https://www.astonmartinf1.com/en-GB/partners,2026-12-16,page_extract
+2026,aston_martin,Financial Times,Telecom & Media,Official Partner,https://www.astonmartinf1.com/en-GB/partners,2026-12-16,page_extract
+2026,haas,Toyota Gazoo Racing,Automotive,Title Partner,https://www.haasf1team.com/partners,2026-12-16,page_extract
+2026,haas,Pirelli,Automotive,Supplier,https://www.haasf1team.com/partners,2026-12-16,page_extract
+2026,haas,Bradesco,Financial Services & Fintech,Official Partner,https://www.haasf1team.com/partners,2026-12-16,page_extract
+2026,haas,Emburse,Financial Services & Fintech,Official Partner,https://www.haasf1team.com/partners,2026-12-16,page_extract
+2026,haas,MGM Rewards,Betting & Crypto,Official Partner,https://www.haasf1team.com/partners,2026-12-16,page_extract
+2026,haas,Play'n GO,Betting & Crypto,Official Partner,https://www.haasf1team.com/partners,2026-12-16,page_extract
+2026,haas,Zoomex,Betting & Crypto,Official Partner,https://www.haasf1team.com/partners,2026-12-16,page_extract
+2026,haas,Infobip,Cloud & Enterprise Tech,Official Partner,https://www.haasf1team.com/partners,2026-12-16,page_extract
+2026,haas,Mphasis,Cloud & Enterprise Tech,Official Partner,https://www.haasf1team.com/partners,2026-12-16,page_extract
+2026,haas,Tenex AI,Cloud & Enterprise Tech,Official Partner,https://www.haasf1team.com/partners,2026-12-16,page_extract
+2026,haas,Exein,Cybersecurity & Cloud,Official Partner,https://www.haasf1team.com/partners,2026-12-16,page_extract
+2026,haas,CommScope,Hardware & Enterprise Tech,Official Partner,https://www.haasf1team.com/partners,2026-12-16,page_extract
+2026,haas,Ruckus,Hardware & Enterprise Tech,Official Partner,https://www.haasf1team.com/partners,2026-12-16,page_extract
+2026,haas,Haas Automation,Industrial & Engineering,Official Partner,https://www.haasf1team.com/partners,2026-12-16,page_extract
+2026,haas,Alpinestars,Luxury & Apparel,Official Partner,https://www.haasf1team.com/partners,2026-12-16,page_extract
+2026,haas,Castore,Luxury & Apparel,Official Partner,https://www.haasf1team.com/partners,2026-12-16,page_extract
+2026,haas,New Era,Luxury & Apparel,Official Partner,https://www.haasf1team.com/partners,2026-12-16,page_extract
+2026,haas,Champagne Taittinger,Consumer & Beverage,Official Partner,https://www.haasf1team.com/partners,2026-12-16,page_extract
+2026,haas,Singha,Consumer & Beverage,Official Partner,https://www.haasf1team.com/partners,2026-12-16,page_extract
+2026,rb,Visa,Financial Services & Fintech,Title Partner,https://www.visacashapprb.com/en/partners,2026-12-16,page_extract
+2026,rb,Cash App,Financial Services & Fintech,Title Partner,https://www.visacashapprb.com/en/partners,2026-12-16,page_extract
+2026,rb,XM Trading,Betting & Crypto,Official Partner,https://www.visacashapprb.com/en/partners,2026-12-16,page_extract
+2026,rb,Salesforce,Cloud & Enterprise Tech,Official Partner,https://www.visacashapprb.com/en/partners,2026-12-16,page_extract
+2026,rb,Confluent,Cloud & Enterprise Tech,Official Partner,https://www.visacashapprb.com/en/partners,2026-12-16,page_extract
+2026,rb,Dynatrace,Cloud & Enterprise Tech,Official Partner,https://www.visacashapprb.com/en/partners,2026-12-16,page_extract
+2026,rb,Introl,Cloud & Enterprise Tech,Official Partner,https://www.visacashapprb.com/en/partners,2026-12-16,page_extract
+2026,rb,ThreatLocker,Cybersecurity & Cloud,Official Partner,https://www.visacashapprb.com/en/partners,2026-12-16,page_extract
+2026,rb,Mobil 1,Energy & Lubricants,Official Partner,https://www.visacashapprb.com/en/partners,2026-12-16,page_extract
+2026,rb,Ford Racing,Automotive,Supplier,https://www.visacashapprb.com/en/partners,2026-12-16,page_extract
+2026,rb,Pirelli,Automotive,Supplier,https://www.visacashapprb.com/en/partners,2026-12-16,page_extract
+2026,rb,Siemens,Industrial & Engineering,Official Partner,https://www.visacashapprb.com/en/partners,2026-12-16,page_extract
+2026,rb,Nouryon,Industrial & Engineering,Official Partner,https://www.visacashapprb.com/en/partners,2026-12-16,page_extract
+2026,rb,Roboze,Industrial & Engineering,Official Partner,https://www.visacashapprb.com/en/partners,2026-12-16,page_extract
+2026,rb,HUGO,Luxury & Apparel,Official Partner,https://www.visacashapprb.com/en/partners,2026-12-16,page_extract
+2026,rb,TUDOR,Luxury & Apparel,Official Partner,https://www.visacashapprb.com/en/partners,2026-12-16,page_extract
+2026,rb,Barilla,Consumer & Beverage,Official Partner,https://www.visacashapprb.com/en/partners,2026-12-16,page_extract
+2026,rb,Student.com,"Travel, Hospitality & Logistics",Official Partner,https://www.visacashapprb.com/en/partners,2026-12-16,page_extract
+2026,williams,Atlassian,Cloud & Enterprise Tech,Title Partner,https://www.williamsf1.com/partners,2026-12-16,page_extract
+2026,williams,Gulf Oil International,Energy & Lubricants,Official Partner,https://www.williamsf1.com/partners,2026-12-16,page_extract
+2026,williams,Pirelli,Automotive,Supplier,https://www.williamsf1.com/partners,2026-12-16,page_extract
+2026,williams,Zoox,Automotive,Official Partner,https://www.williamsf1.com/partners,2026-12-16,page_extract
+2026,williams,Barclays,Financial Services & Fintech,Official Partner,https://www.williamsf1.com/partners,2026-12-16,page_extract
+2026,williams,BNY,Financial Services & Fintech,Official Partner,https://www.williamsf1.com/partners,2026-12-16,page_extract
+2026,williams,Nuveen,Financial Services & Fintech,Official Partner,https://www.williamsf1.com/partners,2026-12-16,page_extract
+2026,williams,Kraken,Betting & Crypto,Official Partner,https://www.williamsf1.com/partners,2026-12-16,page_extract
+2026,williams,Betway,Betting & Crypto,Official Partner,https://www.williamsf1.com/partners,2026-12-16,page_extract
+2026,williams,Jackpot City,Betting & Crypto,Official Partner,https://www.williamsf1.com/partners,2026-12-16,page_extract
+2026,williams,Claude,Cloud & Enterprise Tech,Official Partner,https://www.williamsf1.com/partners,2026-12-16,page_extract
+2026,williams,Airia,Cloud & Enterprise Tech,Official Partner,https://www.williamsf1.com/partners,2026-12-16,page_extract
+2026,williams,Brillio,Cloud & Enterprise Tech,Official Partner,https://www.williamsf1.com/partners,2026-12-16,page_extract
+2026,williams,Keeper Security,Cybersecurity & Cloud,Official Partner,https://www.williamsf1.com/partners,2026-12-16,page_extract
+2026,williams,VAST Data,Hardware & Enterprise Tech,Official Partner,https://www.williamsf1.com/partners,2026-12-16,page_extract
+2026,williams,Komatsu,Industrial & Engineering,Official Partner,https://www.williamsf1.com/partners,2026-12-16,page_extract
+2026,williams,Girard-Perregaux,Luxury & Apparel,Official Partner,https://www.williamsf1.com/partners,2026-12-16,page_extract
+2026,williams,New Era,Luxury & Apparel,Official Partner,https://www.williamsf1.com/partners,2026-12-16,page_extract
+2026,williams,Duracell,Consumer & Beverage,Official Partner,https://www.williamsf1.com/partners,2026-12-16,page_extract
+2026,williams,Estrella Galicia,Consumer & Beverage,Official Partner,https://www.williamsf1.com/partners,2026-12-16,page_extract
+2026,williams,Wilkinson Sword,Consumer & Beverage,Official Partner,https://www.williamsf1.com/partners,2026-12-16,page_extract
+2026,mclaren,Mastercard,Financial Services & Fintech,Official Partner,https://www.mclaren.com/racing/partners/,2026-12-16,page_extract
+2026,mclaren,PUMA,Luxury & Apparel,Official Partner,https://www.mclaren.com/racing/partners/,2026-12-16,page_extract
+2026,mclaren,Google Chrome,Cloud & Enterprise Tech,Title Partner,https://www.mclaren.com/racing/partners/,2026-12-16,knowledge_unverified
+2026,mclaren,Cisco,Hardware & Enterprise Tech,Official Partner,https://www.mclaren.com/racing/partners/,2026-12-16,knowledge_unverified
+2026,mclaren,Dell Technologies,Hardware & Enterprise Tech,Official Partner,https://www.mclaren.com/racing/partners/,2026-12-16,knowledge_unverified
+2026,mclaren,DHL,"Travel, Hospitality & Logistics",Official Partner,https://www.mclaren.com/racing/partners/,2026-12-16,knowledge_unverified
+2026,mclaren,OKX,Betting & Crypto,Official Partner,https://www.mclaren.com/racing/partners/,2026-12-16,knowledge_unverified
+2026,mclaren,Gulf Oil International,Energy & Lubricants,Official Partner,https://www.mclaren.com/racing/partners/,2026-12-16,knowledge_unverified
+2026,mclaren,Pirelli,Automotive,Supplier,https://www.mclaren.com/racing/partners/,2026-12-16,knowledge_unverified
+2026,mclaren,Mercedes-AMG HPP,Automotive,Supplier,https://www.mclaren.com/racing/partners/,2026-12-16,knowledge_unverified
+2026,ferrari,HP,Hardware & Enterprise Tech,Title Partner,https://www.ferrari.com/en-EN/formula1/partners,2026-12-16,knowledge_unverified
+2026,ferrari,Shell,Energy & Lubricants,Official Partner,https://www.ferrari.com/en-EN/formula1/partners,2026-12-16,knowledge_unverified
+2026,ferrari,Santander,Financial Services & Fintech,Official Partner,https://www.ferrari.com/en-EN/formula1/partners,2026-12-16,knowledge_unverified
+2026,ferrari,Amazon Web Services,Cloud & Enterprise Tech,Official Partner,https://www.ferrari.com/en-EN/formula1/partners,2026-12-16,knowledge_unverified
+2026,ferrari,Ray-Ban,Luxury & Apparel,Official Partner,https://www.ferrari.com/en-EN/formula1/partners,2026-12-16,knowledge_unverified
+2026,ferrari,Richard Mille,Luxury & Apparel,Official Partner,https://www.ferrari.com/en-EN/formula1/partners,2026-12-16,knowledge_unverified
+2026,ferrari,PUMA,Luxury & Apparel,Official Partner,https://www.ferrari.com/en-EN/formula1/partners,2026-12-16,knowledge_unverified
+2026,ferrari,Pirelli,Automotive,Supplier,https://www.ferrari.com/en-EN/formula1/partners,2026-12-16,knowledge_unverified
+2026,alpine,BWT,Industrial & Engineering,Title Partner,https://www.alpinecars.com/en/formula-1/partners,2026-12-16,knowledge_unverified
+2026,alpine,Castrol,Energy & Lubricants,Official Partner,https://www.alpinecars.com/en/formula-1/partners,2026-12-16,knowledge_unverified
+2026,alpine,Pirelli,Automotive,Supplier,https://www.alpinecars.com/en/formula-1/partners,2026-12-16,knowledge_unverified
+2026,alpine,Mercedes-AMG HPP,Automotive,Supplier,https://www.alpinecars.com/en/formula-1/partners,2026-12-16,knowledge_unverified
+2026,alpine,Renault Group,Automotive,Official Partner,https://www.alpinecars.com/en/formula-1/partners,2026-12-16,knowledge_unverified
+2026,audi,Revolut,Financial Services & Fintech,Title Partner,https://www.audi.com/en/motorsport/formula-1/,2026-12-16,knowledge_unverified
+2026,audi,Glencore,Energy & Lubricants,Official Partner,https://www.audi.com/en/motorsport/formula-1/,2026-12-16,knowledge_unverified
+2026,audi,Pirelli,Automotive,Supplier,https://www.audi.com/en/motorsport/formula-1/,2026-12-16,knowledge_unverified
+2026,audi,Audi AG,Automotive,Official Partner,https://www.audi.com/en/motorsport/formula-1/,2026-12-16,knowledge_unverified
+2026,cadillac,Ferrari (Power Unit),Automotive,Supplier,https://www.cadillacf1team.com/,2026-12-16,knowledge_unverified
+2026,cadillac,Pirelli,Automotive,Supplier,https://www.cadillacf1team.com/,2026-12-16,knowledge_unverified
+2026,cadillac,Tommy Hilfiger,Luxury & Apparel,Official Partner,https://www.cadillacf1team.com/,2026-12-16,knowledge_unverified
+2026,cadillac,General Motors,Automotive,Official Partner,https://www.cadillacf1team.com/,2026-12-16,knowledge_unverified
